@@ -123,16 +123,6 @@ const Footer = ({ id }) => {
             <div className="flex flex-wrap gap-4 sm:gap-6 text-3xl sm:text-4xl">
               {[
                 {
-                  icon: <FaFacebookF />,
-                  href: 'https://www.facebook.com/share/12EkogkVvco/',
-                  color: 'text-blue-500',
-                },
-                {
-                  icon: <FaInstagram />,
-                  href: 'https://www.instagram.com/shubha_roy_i?utm_source=qr&igsh=MWx4a2ZsOXBremE1NA==',
-                  color: 'text-pink-400',
-                },
-                {
                   icon: <FaLinkedinIn />,
                   href: 'https://www.linkedin.com/in/shubha-roy-838085355/',
                   color: 'text-blue-400',

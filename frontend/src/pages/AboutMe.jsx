@@ -18,16 +18,42 @@ import {
   FaNodeJs,
   FaLaptopCode,
   FaJava,
+  FaBrain,
+  FaAws,
+  FaRobot,
+  FaNetworkWired,
+  FaSyncAlt,
+  FaShieldAlt,
+  FaSitemap,
+  FaTasks,
 } from 'react-icons/fa';
-import { FaBrain } from "react-icons/fa";
-import { SiGraphql ,SiApachekafka, SiExpress, SiTailwindcss, SiMongodb, SiRedis, SiPostman, SiVite, SiPostgresql, SiMysql,
+import {
+  SiGraphql,
+  SiApachekafka,
+  SiExpress,
+  SiTailwindcss,
+  SiMongodb,
+  SiRedis,
+  SiPostman,
+  SiVite,
+  SiPostgresql,
+  SiMysql,
   SiTypescript,
   SiNextdotjs,
   SiFastapi,
   SiGithubactions,
   SiN8N,
   SiGooglecolab,
-  SiScikitlearn,} from 'react-icons/si';
+  SiScikitlearn,
+  SiSocketdotio,
+  SiPydantic,
+  SiVitest,
+  SiJest,
+  SiK6,
+  SiNginx,
+  SiGooglegemini,
+} from 'react-icons/si';
+import { VscDashboard } from 'react-icons/vsc';
 import Particles from '../bg-style/Particles';
 import { motion } from 'framer-motion';
 import SectionHeading from '../components/SectionHeading';
@@ -114,7 +140,7 @@ const AboutMe = () => {
 
         {/* Cards Section */}
         <motion.div
-          className="mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"
+          className="mt-16 grid grid-cols-1 md:grid-cols-2 gap-6"
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true }}
@@ -140,6 +166,7 @@ const AboutMe = () => {
                 { icon: <FaCss3Alt className="w-7 h-7 text-blue-500 mr-2" />, text: "CSS3" },
                 { icon: <FaCuttlefish className="w-7 h-7 text-blue-600 mr-2" />, text: "C/C++" },
                 { icon: <FaJava className="w-7 h-7 text-red-400 mr-2" />, text: "Java" },
+                { icon: <FaDatabase className="w-7 h-7 text-blue-400 mr-2" />, text: "SQL" },
               ],
               accent: "blue-300"
             },
@@ -151,9 +178,14 @@ const AboutMe = () => {
                 { icon: <SiNextdotjs className="w-7 h-7 text-gray-200 mr-2" />, text: "Next.js" },
                 { icon: <FaNodeJs className="w-7 h-7 text-green-600 mr-2" />, text: "Node.js" },
                 { icon: <SiExpress className="w-7 h-7 text-gray-400 mr-2" />, text: "Express.js" },
+                { icon: <SiSocketdotio className="w-7 h-7 text-gray-300 mr-2" />, text: "Socket.IO" },
+                { icon: <FaTasks className="w-7 h-7 text-red-400 mr-2" />, text: "BullMQ" },
                 { icon: <SiFastapi className="w-7 h-7 text-green-400 mr-2" />, text: "FastAPI" },
+                { icon: <SiPydantic className="w-7 h-7 text-purple-400 mr-2" />, text: "Pydantic" },
                 { icon: <SiVite className="w-7 h-7 text-purple-400 mr-2" />, text: "Vite" },
                 { icon: <SiTailwindcss className="w-7 h-7 text-teal-400 mr-2" />, text: "Tailwind CSS" },
+                { icon: <SiVitest className="w-7 h-7 text-green-400 mr-2" />, text: "Vitest" },
+                { icon: <SiJest className="w-7 h-7 text-red-400 mr-2" />, text: "Jest" },
               ],
               accent: "purple-300"
             },
@@ -166,8 +198,14 @@ const AboutMe = () => {
                 { icon: <FaGithub className="w-7 h-7 text-gray-200 mr-2" />, text: "GitHub" },
                 { icon: <SiGithubactions className="w-7 h-7 text-blue-400 mr-2" />, text: "GitHub Actions" },
                 { icon: <SiPostman className="w-7 h-7 text-orange-300 mr-2" />, text: "Postman" },
+                { icon: <SiK6 className="w-7 h-7 text-purple-400 mr-2" />, text: "k6" },
                 { icon: <FaDocker className="w-7 h-7 text-blue-400 mr-2" />, text: "Docker" },
+                { icon: <FaDocker className="w-7 h-7 text-blue-400 mr-2" />, text: "Docker Compose" },
+                { icon: <FaAws className="w-7 h-7 text-orange-400 mr-2" />, text: "AWS" },
+                { icon: <SiNginx className="w-7 h-7 text-green-400 mr-2" />, text: "NGINX" },
                 { icon: <SiApachekafka className="w-7 h-7 text-red-400 mr-2" />, text: "Apache Kafka" },
+                { icon: <FaSitemap className="w-7 h-7 text-yellow-400 mr-2" />, text: "Apache ZooKeeper" },
+                { icon: <VscDashboard className="w-7 h-7 text-purple-400 mr-2" />, text: "Kafka UI" },
                 { icon: <SiGraphql className="w-7 h-7 text-pink-500 mr-2" />, text: "GraphQL" },
                 { icon: <SiN8N className="w-7 h-7 text-orange-500 mr-2" />, text: "n8n" },
                 { icon: <SiGooglecolab className="w-7 h-7 text-yellow-400 mr-2" />, text: "Google Colab" },
@@ -182,9 +220,25 @@ const AboutMe = () => {
                 { icon: <SiMongodb className="w-7 h-7 text-green-400 mr-2" />, text: "MongoDB" },
                 { icon: <SiRedis className="w-7 h-7 text-red-400 mr-2" />, text: "Redis" },
                 { icon: <SiPostgresql className="w-7 h-7 text-blue-500 mr-2" />, text: "Postgresql" },
+                { icon: <SiPostgresql className="w-7 h-7 text-blue-400 mr-2" />, text: "pgvector" },
                 {icon: <SiMysql className="w-7 h-7 text-blue-500 mr-2" />, text: "MySQL"},
               ],
               accent: "green-300"
+            },
+            {
+              title: "AI/ML & Distributed Systems",
+              icon: <FaBrain className="w-8 h-8 text-pink-300 mr-3" />,
+              items: [
+                { icon: <SiGooglegemini className="w-7 h-7 text-blue-400 mr-2" />, text: "Google Gemini API" },
+                { icon: <SiScikitlearn className="w-7 h-7 text-orange-400 mr-2" />, text: "Scikit-learn" },
+                { icon: <FaRobot className="w-7 h-7 text-purple-400 mr-2" />, text: "LLM Integration" },
+                { icon: <FaDatabase className="w-7 h-7 text-blue-400 mr-2" />, text: "RAG" },
+                { icon: <SiApachekafka className="w-7 h-7 text-red-400 mr-2" />, text: "Event-Driven Architecture" },
+                { icon: <FaNetworkWired className="w-7 h-7 text-cyan-400 mr-2" />, text: "Microservices" },
+                { icon: <FaSyncAlt className="w-7 h-7 text-green-400 mr-2" />, text: "Fault Tolerance" },
+                { icon: <FaShieldAlt className="w-7 h-7 text-yellow-400 mr-2" />, text: "Idempotent Processing" },
+              ],
+              accent: "pink-300"
             },
             {
               title: "Education",

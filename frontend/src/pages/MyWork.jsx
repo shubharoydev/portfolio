@@ -98,30 +98,56 @@ const ProjectCard = ({ project }) => {
 };
 
 const projects = [
-  {
-    id: 1,
-    title: "Doctor Appointment Booking System",
-    image:
-      "https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=800&q=80",
-    shortDesc: "A MERN-based healthcare platform for doctor profiles, scheduling, and secure appointment booking.",
-    longDesc:
-      "A robust MERN stack web application designed for seamless healthcare booking. It enables patients to register, search doctors, and book appointments, while doctors can manage profiles, availability, and appointment history. Features include OTP-based authentication, role-based access, image uploads via Cloudinary, GraphQL API integration, and Redis caching for optimized search performance. Secure sessions are managed with JWT tokens, ensuring a scalable and efficient healthcare solution.",
-    projectLink: "https://medilynk.vercel.app",
-    githubLink: "https://github.com/shubharoydev/Doctor-Appointment-Booking",
-    tags: ["MERN", "Node.js", "Express", "MongoDB", "Redis", "GraphQL", "Tailwind CSS", "Cloudinary"],
-  },
-  {
-    id: 2,
-    title: "Subscription Model Backend",
-    image:
-      "https://images.unsplash.com/photo-1591696205602-2f950c417cb9?auto=format&fit=crop&w=800&q=80",
-    shortDesc: "A secure backend for subscription management with reminders, authentication, and email workflows.",
-    longDesc:
-      "Built with Node.js, Express, and MongoDB, this backend service manages subscriptions, user authentication, and automated renewal reminders. It integrates Nodemailer for email notifications, QStash for scheduling workflows, and Arcjet for bot protection and rate limiting. Designed for scalability and security, it ensures smooth subscription handling with real-time reminders and persistent data storage.",
-    projectLink: "https://subscription-model-backend.onrender.com",
-    githubLink: "https://github.com/shubharoydev/subscription-model-backend",
-    tags: ["Node.js", "Express", "MongoDB", "Nodemailer", "QStash", "Arcjet"],
-  },
+{
+  id: 1,
+  title: "GhostMessage-Eval",
+  image:
+    "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80",
+  shortDesc:
+    "A deterministic AI evaluation benchmark for testing distributed-systems reasoning and failure recovery.",
+  longDesc:
+    "Built a deterministic evaluation framework that tests how LLMs reason about complex distributed-systems failures using 10 core scenarios and 20 base/counterfactual variants. Features an offline event simulator, ground-truth invariant verification, and a six-dimensional grading engine covering state reconstruction, root-cause analysis, delivery semantics, recovery safety, evidence grounding, and uncertainty calibration. Separates provider and protocol failures from actual reasoning scores without relying on LLM judges.",
+  githubLink:
+    "https://github.com/shubharoydev/GhostMessage-Eval",
+  tags: [
+    "Python",
+    "LLM Evaluation",
+    "Distributed Systems",
+    "Benchmarking",
+    "Pytest",
+    "Gemini",
+    "NVIDIA Nemotron",
+    "Groq",
+    "OpenRouter"
+  ],
+},
+
+{
+  id: 2,
+  title: "StudyForge Pulse",
+  image:
+    "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=80",
+  shortDesc:
+    "An AI-powered adaptive learning platform that transforms study materials into an interactive knowledge ecosystem.",
+  longDesc:
+    "Developed a full-stack adaptive learning platform that converts PDFs, lecture slides, and notes into an interactive Knowledge Mesh. Features AI-generated quizzes with partial-credit grading, citation-backed Retrieval-Augmented Generation (RAG), hybrid semantic and lexical search, FSRS-based spaced repetition, personalized learning recommendations, and progress analytics. Built with an offline-first architecture, asynchronous document processing, idempotent quiz submissions, and background-job fallbacks using MongoDB, Redis, and PostgreSQL with pgvector.",
+  githubLink:
+    "https://github.com/shubharoydev/Studyforge-Pulse",
+  tags: [
+    "React 19",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "Redis",
+    "BullMQ",
+    "PostgreSQL",
+    "pgvector",
+    "RAG",
+    "AI/ML",
+    "Tailwind CSS"
+  ],
+},
+
   {
     id: 3,
     title: "AI-Powered Distributed Chat Application",
@@ -221,6 +247,30 @@ const projects = [
     githubLink: "https://github.com/shubharoydev/portfolio",
     tags: ["React", "Node.js", "Express.js", "Tailwind CSS"],
   },
+  {
+    id: 7,
+    title: "Doctor Appointment Booking System",
+    image:
+      "https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=800&q=80",
+    shortDesc: "A MERN-based healthcare platform for doctor profiles, scheduling, and secure appointment booking.",
+    longDesc:
+      "A robust MERN stack web application designed for seamless healthcare booking. It enables patients to register, search doctors, and book appointments, while doctors can manage profiles, availability, and appointment history. Features include OTP-based authentication, role-based access, image uploads via Cloudinary, GraphQL API integration, and Redis caching for optimized search performance. Secure sessions are managed with JWT tokens, ensuring a scalable and efficient healthcare solution.",
+    projectLink: "https://medilynk.vercel.app",
+    githubLink: "https://github.com/shubharoydev/Doctor-Appointment-Booking",
+    tags: ["MERN", "Node.js", "Express", "MongoDB", "Redis", "GraphQL", "Tailwind CSS", "Cloudinary"],
+  },
+    {
+    id: 8,
+    title: "Subscription Model Backend",
+    image:
+      "https://images.unsplash.com/photo-1591696205602-2f950c417cb9?auto=format&fit=crop&w=800&q=80",
+    shortDesc: "A secure backend for subscription management with reminders, authentication, and email workflows.",
+    longDesc:
+      "Built with Node.js, Express, and MongoDB, this backend service manages subscriptions, user authentication, and automated renewal reminders. It integrates Nodemailer for email notifications, QStash for scheduling workflows, and Arcjet for bot protection and rate limiting. Designed for scalability and security, it ensures smooth subscription handling with real-time reminders and persistent data storage.",
+    projectLink: "https://subscription-model-backend.onrender.com",
+    githubLink: "https://github.com/shubharoydev/subscription-model-backend",
+    tags: ["Node.js", "Express", "MongoDB", "Nodemailer", "QStash", "Arcjet"],
+  }
 ];
 
 const MyWork = () => {
