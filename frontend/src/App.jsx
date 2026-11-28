@@ -3,6 +3,7 @@ import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import AboutMe from './pages/AboutMe';
 import MyWork from './pages/MyWork';
+import Certificates from './pages/Certificates';
 import MobileWarningModal from './components/MobileWarningModal';
 import { Analytics } from '@vercel/analytics/react';
 import './App.css';
@@ -16,6 +17,7 @@ function App() {
         <Hero id="hero"/>
         <AboutMe id="aboutme"/>
         <MyWork id="mywork" />
+        <Certificates id="certificates" />
       </main>
       <Footer id="footer" />
       <Analytics />

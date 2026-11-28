@@ -292,11 +292,18 @@ const AboutMe = () => {
                 <h3 className="text-lg font-semibold text-white">{card.title}</h3>
               </div>
               {card.items ? (
-                <div className="flex flex-wrap gap-2 relative z-10 flex-1">
+                <div className="flex flex-wrap items-center content-start gap-2.5 relative z-10 flex-1">
                   {card.items.map((item, i) => (
-                    <div key={i} className="flex items-center bg-gray-700/30 px-3 py-1.5 rounded-lg border border-gray-600/30 hover:border-gray-500/50 hover:bg-gray-700/50 transition-colors">
-                      {item.icon}
-                      <span className="text-gray-200 text-sm ml-2">{item.text}</span>
+                    <div
+                      key={i}
+                      className="inline-flex items-center h-10 px-3.5 bg-gray-800/60 hover:bg-gray-700/60 rounded-xl border border-white/10 hover:border-white/20 transition-all duration-200 shadow-sm"
+                    >
+                      <span className="flex-shrink-0 flex items-center justify-center">
+                        {item.icon}
+                      </span>
+                      <span className="text-gray-200 text-sm font-medium tracking-wide">
+                        {item.text}
+                      </span>
                     </div>
                   ))}
                 </div>

@@ -49,7 +49,10 @@ const Navbar = () => {
             </a>
             <a href="#mywork" className="text-white hover:underline">
               My Work
-              </a>
+            </a>
+            <a href="#certificates" className="text-white hover:underline">
+              Certificates
+            </a>
             <a
               href="https://docs.google.com/document/d/1gQdkV_6vMdyA2yhZsN5ANTvWBYLIsJKLjjaQ-FBBBf4/edit?usp=sharing"
               className="text-white hover:underline"
@@ -117,6 +120,7 @@ const Navbar = () => {
           <a href="#hero"    onClick={closeMenu} className="hover:text-gray-300 transition-colors">Home</a>
           <a href="#aboutme" onClick={closeMenu} className="hover:text-gray-300 transition-colors">About me</a>
           <a href="#mywork"  onClick={closeMenu} className="hover:text-gray-300 transition-colors">My Work</a>
+          <a href="#certificates" onClick={closeMenu} className="hover:text-gray-300 transition-colors">Certificates</a>
           <a
             href="https://docs.google.com/document/d/e/2PACX-1vS8nOqcCXLeL7FF_hyx8It3UUxhx3eUB-9dQLwLbEM6KUSM3tY-7Y5M82eM8PnzKC40GQO89KqBxSlM/pub"
             target="_blank"
